@@ -1,7 +1,6 @@
 /* Shared behaviour for all Sakura designs:
    1. Left/right arrows to switch between the three designs (same page type)
    2. Loads restaurant photos from /images into [data-img] slots
-   3. Swaps in the real logo (images/logo.png) when it exists
    4. Draws the Sakura crest into .mon elements */
 (function () {
   var DESIGNS = ["design-1", "design-2", "design-3"];
@@ -50,13 +49,6 @@
     tryLoad("../images/" + name, 0, function (src) {
       el.style.backgroundImage = 'url("' + src + '")';
       el.classList.add("loaded");
-    });
-  });
-
-  // ---- 3. Real logo ----
-  tryLoad("../images/logo", 0, function (src) {
-    document.querySelectorAll("[data-logo]").forEach(function (el) {
-      el.innerHTML = '<img src="' + src + '" alt="Sakura" style="max-height:' + (el.getAttribute("data-logo") || "70") + 'px;width:auto">';
     });
   });
 

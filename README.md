@@ -1,6 +1,6 @@
 # Sakura: demo website (3 designs)
 
-Open `index.html`. It opens Design 1. Use the **‹ ›** arrows on the left and right edges (or the keyboard arrow keys) to switch designs. Each design has its own **Home** page and **Menu** page, and the arrows keep you on the same kind of page.
+Open `index.html` for the cover page, which shows all three homepages and all three menu pages. Use the **‹ ›** arrows on the left and right edges (or the keyboard arrow keys) to switch designs. Each design has its own **Home** page and **Menu** page, and the arrows keep you on the same kind of page.
 
 | Design | Based on | Pages |
 |---|---|---|
@@ -20,3 +20,8 @@ To add more, drop a file into `images/` and point a `data-img="name"` slot at it
 - Hours (Wanderlog): Mon 18:00–22:00; Tue–Sat 12:00–14:30 and 18:00–22:00; closed Sunday.
 - Rating: 4.8★ from 882 reviews (Wanderlog).
 - Menu (`assets/menu-data.js`): transcribed from photos of their dine-in and take-away menus. Those photos may be older than today's prices (the user reports donburi now at £16.90), so check prices with the restaurant before going live. Edit once and all three menus update.
+
+## Sharing the demo
+
+Upload the whole folder (or the deploy zip) to a free static host such as Netlify Drop (app.netlify.com/drop) and rename the site, e.g. `sakura-weston.netlify.app`.
+Every page carries `noindex`, so the demo stays out of search results until the restaurant approves it.
