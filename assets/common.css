@@ -189,3 +189,8 @@ a { color: inherit; }
   .sk-story .chef { max-width: 420px; }
   .sk-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* "Demo menu" notice above every menu */
+.demo-note { position: relative; z-index: 2; max-width: 760px; margin: 0 auto 48px; padding: 18px 24px 18px 26px; border: 1.5px dashed #c8202f; border-left: 6px solid #c8202f; background: #fff6f6; color: #3a2226; text-align: left; }
+.demo-note .demo-tag { display: inline-block; font: 700 12px/1 Jost, "Didact Gothic", system-ui, sans-serif; letter-spacing: .22em; text-transform: uppercase; color: #fff; background: #c8202f; padding: 7px 10px; margin-bottom: 10px; }
+.demo-note p { margin: 0; font: 400 15px/1.6 "Didact Gothic", Jost, system-ui, sans-serif; color: #3a2226; }
