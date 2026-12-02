@@ -74,8 +74,13 @@ footer.foot { text-align: center; padding: 50px 0 0; font-size: 12px; letter-spa
 .mi p { margin: 4px 0 0; font-size: 13px; color: #777; line-height: 1.6; }
 
 @media (max-width: 820px) {
-  header.top { flex-direction: column; gap: 22px; padding-top: 28px; }
-  nav.boxed { justify-content: center; }
+  header.top { gap: 10px; padding-block: 10px; margin-top: 12px; }
+  nav.boxed { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; min-width: 0; }
+  nav.boxed a { white-space: nowrap; padding: 8px 10px; }
+  header.top .social { display: none; }
+  .hero-cta { justify-content: center; }
+  .hero .words > .orn[data-orn="enso"] { width: 290px !important; height: 290px !important; right: auto !important; left: 50% !important; margin-left: -145px; top: -78px !important; }
+  .hero .kanji-block > .orn { display: none; }
   .hero { flex-direction: column-reverse; padding: 60px 0; gap: 20px; }
   .hero .words { text-align: center; }
   .split, .fresh, .info { grid-template-columns: 1fr; }
@@ -88,3 +93,17 @@ footer.foot { text-align: center; padding: 50px 0 0; font-size: 12px; letter-spa
 /* shared sections, Design 1 look */
 body { --sk-bg: #fff; --sk-alt: #f7f3f3; --sk-fg: #111; --sk-muted: #555; --sk-accent: #c8202f; --sk-line: #e6dcdd; --sk-head: "Jost", system-ui, sans-serif; }
 body .sk { padding-inline: clamp(20px, 5vw, 64px); }
+
+/* Header stays visible while scrolling */
+header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 60; margin-top: 36px; padding-block: 14px;
+  background: rgba(255,255,255,.96); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  box-shadow: 0 0 0 100vmax rgba(255,255,255,.96), 0 1px 0 100vmax #efe4e6; clip-path: inset(0 -100vmax -1px); }
+/* Menu + Reservations buttons under the rating */
+.hero-cta { display: flex; gap: 12px; justify-content: flex-end; margin-top: 20px; flex-wrap: wrap; }
+.hero-cta a { margin: 0; padding: 13px 26px; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; text-decoration: none; border: 1px solid #111; }
+.hero-cta .solid { background: #111; color: #fff; }
+.hero-cta .solid:hover { background: var(--rose); border-color: var(--rose); }
+.hero-cta .line { color: #111; }
+.hero-cta .line:hover { background: #111; color: #fff; }
+.hero-cta a:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+html { scroll-padding-top: 90px; }
