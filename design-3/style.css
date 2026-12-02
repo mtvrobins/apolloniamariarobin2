@@ -80,3 +80,7 @@ footer.foot { background: #2a0f16; color: #f1d5da; text-align: center; padding: 
 }
 .welcome > p { max-width: 640px; margin-left: auto; margin-right: auto; }
 .mtitle p { position: relative; z-index: 2; }
+/* shared sections, Design 3 look */
+body { --sk-bg: #fff; --sk-alt: #faf5f6; --sk-fg: #2a1418; --sk-muted: #5f5355; --sk-accent: #7d1d2b; --sk-line: #e3c7cd; --sk-head: "Cormorant Garamond", Georgia, serif; }
+.sk h2 { font-style: italic; font-weight: 600; color: var(--sk-accent); font-size: clamp(32px, 4vw, 44px); }
+.sk-award { border-radius: 18px; border-width: 2px; border-color: var(--sk-accent); }

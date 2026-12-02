@@ -85,3 +85,6 @@ footer.foot { text-align: center; padding: 50px 0 0; font-size: 12px; letter-spa
 }
 .hero > .words, .hero > .kanji-block { position: relative; z-index: 2; }
 .menu-head > .kanji, .menu-head > h1 { position: relative; z-index: 2; }
+/* shared sections, Design 1 look */
+body { --sk-bg: #fff; --sk-alt: #f7f3f3; --sk-fg: #111; --sk-muted: #555; --sk-accent: #c8202f; --sk-line: #e6dcdd; --sk-head: "Jost", system-ui, sans-serif; }
+body .sk { padding-inline: clamp(20px, 5vw, 64px); }

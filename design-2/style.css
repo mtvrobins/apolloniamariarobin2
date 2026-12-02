@@ -66,3 +66,6 @@ footer.foot .mon { width: 42px; height: 42px; display: block; margin: 0 auto 14p
   .strip .ph { aspect-ratio: 2 / 1; }
   .visit { grid-template-columns: 1fr; }
 }
+/* shared sections, Design 2 look */
+body { --sk-bg: #121010; --sk-alt: #1b1617; --sk-fg: #f1eaea; --sk-muted: #b9abad; --sk-accent: #ec9aa4; --sk-line: #3a2c2f; --sk-head: "Noto Serif JP", Georgia, serif; }
+.sk .map-foot { color: #ddd; }

@@ -125,7 +125,67 @@ a { color: inherit; }
 .sakura-wm svg { height: 1em; width: auto; display: block; }
 .sakura-logo { display: inline-flex; align-items: center; gap: .3em; color: #111; line-height: 1; vertical-align: middle; }
 .sakura-logo .lk-kanji { display: block; line-height: 0; }
-.sakura-logo .lk-kanji svg { height: 1.9em; width: auto; display: block; }
+.sakura-logo .lk-kanji svg { height: 2.25em; width: auto; display: block; }
 .sakura-logo .lk-stack { display: flex; flex-direction: column; align-items: stretch; }
+.sakura-logo .lk-finest { display: block; margin-top: .14em; font-family: Jost, "Didact Gothic", "Century Gothic", system-ui, sans-serif; font-weight: 600; font-size: .3em; line-height: 1.15; text-transform: uppercase; letter-spacing: .3em; text-align: justify; text-align-last: justify; color: currentColor; }
 .sakura-logo .lk-rule { height: max(1px, .045em); background: currentColor; margin: .16em 0 .1em; }
-.sakura-logo .lk-tag { font-family: "Didact Gothic", "Century Gothic", system-ui, sans-serif; font-size: .39em; letter-spacing: .115em; text-align: center; white-space: nowrap; color: #2b2627; line-height: 1.2; }
+.sakura-logo .lk-tag { font-family: "Didact Gothic", "Century Gothic", system-ui, sans-serif; font-size: .39em; letter-spacing: .115em; text-align: center; text-align-last: center; white-space: nowrap; color: #2b2627; line-height: 1.2; }
+
+/* ---------- Find-us map carousel (map.js) ---------- */
+.map-carousel { width: 100%; max-width: 980px; margin: 0 auto; }
+.map-frame { position: relative; aspect-ratio: 810 / 373; max-width: 100%; overflow: hidden; border: 1px solid #e6d3d7; background: #f8f1e7; }
+.map-slide { position: absolute; inset: 0; margin: 0; opacity: 0; transition: opacity .45s ease; pointer-events: none; }
+.map-slide.is-active { opacity: 1; pointer-events: auto; }
+.map-slide svg.sakura-map, .map-slide img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.map-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 4; width: 40px; height: 40px; border-radius: 50%; border: 1px solid #d9aab5; background: rgba(255,250,247,.92); color: #7d1d2b; font-size: 26px; line-height: 1; cursor: pointer; display: grid; place-items: center; padding: 0 0 3px; }
+.map-arrow:hover { background: #7d1d2b; color: #fff; }
+.map-arrow:focus-visible, .map-dots button:focus-visible, .map-go:focus-visible { outline: 2px solid #c8202f; outline-offset: 2px; }
+.map-arrow.prev { left: 10px; } .map-arrow.next { right: 10px; }
+.map-foot { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; justify-content: space-between; padding-top: 12px; font-size: 14px; }
+.map-dots { display: flex; gap: 8px; }
+.map-dots button { width: 10px; height: 10px; border-radius: 50%; border: 1px solid #a0606e; background: transparent; padding: 0; cursor: pointer; }
+.map-dots button.on { background: #7d1d2b; border-color: #7d1d2b; }
+.map-cap { flex: 1; min-width: 0; text-align: center; opacity: .8; }
+.map-go { color: #c8202f; text-decoration: none; font-weight: 500; letter-spacing: .04em; white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { .map-slide { transition: none; } }
+@media (max-width: 560px) { .map-cap { order: 3; flex-basis: 100%; text-align: left; } .map-arrow { width: 34px; height: 34px; font-size: 22px; } }
+
+/* ---------- Shared sections: Our Story, Recognition, Find us ----------
+   Each design sets --sk-bg, --sk-alt, --sk-fg, --sk-muted, --sk-accent, --sk-line, --sk-head */
+.sk { background: var(--sk-bg); color: var(--sk-fg); padding-block: 90px; padding-inline: max(20px, calc((100% - 1100px) / 2)); position: relative; overflow: hidden; }
+.sk.alt { background: var(--sk-alt); }
+.sk-eyebrow { display: block; font-size: 12px; letter-spacing: .32em; text-transform: uppercase; color: var(--sk-accent); font-weight: 600; margin-bottom: 14px; }
+.sk h2 { font-family: var(--sk-head); font-weight: 400; font-size: clamp(28px, 3.6vw, 40px); line-height: 1.15; margin: 0 0 22px; text-wrap: balance; }
+.sk h3 { font-family: var(--sk-head); font-weight: 400; font-size: 22px; margin: 30px 0 10px; }
+.sk p { line-height: 1.85; color: var(--sk-muted); margin: 0 0 14px; max-width: 62ch; }
+.sk > * { position: relative; z-index: 2; }
+.sk > .orn { z-index: 1; }
+
+.sk-story { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; align-items: center; }
+.sk-story .chef { position: relative; aspect-ratio: 4 / 5; max-width: 100%; }
+.sk-story .chef .ph { position: absolute; inset: 0; }
+.sk-story .chef figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 18px; background: linear-gradient(transparent, rgba(0,0,0,.65)); color: #fff; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; z-index: 2; }
+.sk-story blockquote { margin: 22px 0 0; padding-left: 18px; border-left: 2px solid var(--sk-accent); font-family: var(--sk-head); font-size: 19px; line-height: 1.6; color: var(--sk-fg); max-width: 60ch; }
+
+.sk-awards-head { text-align: center; margin-bottom: 40px; }
+.sk-awards-head p { margin: 0 auto; }
+.sk-awards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.sk-award { border: 1px solid var(--sk-line); padding: 30px 24px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px; background: color-mix(in srgb, var(--sk-bg) 85%, transparent); }
+.sk-award .mon { width: 40px; height: 40px; }
+.sk-award .big { font-family: var(--sk-head); font-size: 40px; line-height: 1; color: var(--sk-fg); }
+.sk-award .stars { color: #e0a100; letter-spacing: 3px; font-size: 18px; }
+.sk-award b { font-weight: 600; font-size: 17px; color: var(--sk-fg); line-height: 1.35; }
+.sk-award span.by { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--sk-accent); }
+.sk-award small { font-size: 14px; color: var(--sk-muted); line-height: 1.5; }
+
+.sk-gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.sk-gallery .ph { aspect-ratio: 3 / 4; max-width: 100%; }
+.sk-map-head { text-align: center; margin-bottom: 28px; }
+.sk-map-head p { margin: 0 auto; }
+
+@media (max-width: 820px) {
+  .sk { padding-block: 64px; }
+  .sk-story, .sk-awards { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .sk-story .chef { max-width: 420px; }
+  .sk-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

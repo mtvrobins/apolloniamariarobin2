@@ -1,6 +1,6 @@
 /* Sakura's own logo, traced from their printed menu:
    .sakura-wm    the SAKURA wordmark (black letters, three red bars)
-   .sakura-logo  full lockup: [桜] SAKURA / rule / Japanese Restaurant  (add data-kanji for the 桜)
+   .sakura-logo  full lockup: [桜] SAKURA / FINEST LIMITED / rule / Japanese Restaurant  (add data-kanji for the 桜)
    .mon          the crest (data-mono="#fff" draws it in one colour)
    Load after common.js (which draws .sakura-kanji). */
 (function () {
@@ -12,12 +12,13 @@
   function kanjiSVG() { return window.SAKURA_KANJI_SVG || ""; }
   document.querySelectorAll(".sakura-logo").forEach(function (el) {
     el.setAttribute("role", "img");
-    el.setAttribute("aria-label", "桜 Sakura, Japanese Restaurant");
+    el.setAttribute("aria-label", "桜 Sakura Finest Limited, Japanese Restaurant");
     el.innerHTML = (el.hasAttribute("data-kanji") ? '<span class="lk-kanji">' + kanjiSVG() + '</span>' : '') +
-      '<span class="lk-stack"><span class="sakura-wm">' + WM + '</span><span class="lk-rule"></span><span class="lk-tag">Japanese Restaurant</span></span>';
+      '<span class="lk-stack"><span class="sakura-wm">' + WM + '</span><span class="lk-finest">Finest Limited</span><span class="lk-rule"></span><span class="lk-tag">Japanese Restaurant</span></span>';
   });
   document.querySelectorAll(".sakura-wm:empty").forEach(function (el) {
     el.setAttribute("role", "img"); el.setAttribute("aria-label", "Sakura"); el.innerHTML = WM;
   });
+  window.SAKURA_CREST_SVG = crest();
   document.querySelectorAll(".mon").forEach(function (el) { el.innerHTML = crest(el.getAttribute("data-mono")); });
 })();
