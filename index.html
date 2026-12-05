@@ -69,10 +69,10 @@ h1 { font-family: var(--display); font-style: italic; font-weight: 600; font-siz
 .body { padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
 .body h2 { margin: 0; font-weight: 400; font-size: 20px; }
 .body p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.6; }
-.howto { display: flex; align-items: center; gap: clamp(16px, 3vw, 32px); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding-block: clamp(26px, 4vw, 40px); }
-.howto p { margin: 0; font-family: var(--display); font-style: italic; font-weight: 600; font-size: clamp(26px, 4.2vw, 44px); line-height: 1.2; color: var(--fg); text-wrap: balance; min-width: 0; }
-.howto-arrows { flex: none; display: grid; place-items: center; width: clamp(64px, 9vw, 92px); height: clamp(64px, 9vw, 92px); border-radius: 50%; background: var(--accent); color: var(--bg); font-size: clamp(26px, 4vw, 38px); letter-spacing: .05em; }
-@media (max-width: 520px) { .howto { flex-direction: column; align-items: flex-start; } }
+.howto { display: flex; align-items: center; gap: clamp(14px, 2.5vw, 24px); padding-block: 0; margin-top: -20px; }
+.howto p { margin: 0; font-family: var(--display); font-style: italic; font-weight: 600; font-size: clamp(21px, 3vw, 32px); line-height: 1.2; color: var(--fg); text-wrap: balance; min-width: 0; }
+.howto-arrows { flex: none; display: grid; place-items: center; width: clamp(52px, 6vw, 68px); height: clamp(52px, 6vw, 68px); border-radius: 50%; background: var(--accent); color: var(--bg); font-size: clamp(22px, 3vw, 28px); letter-spacing: .05em; }
+@media (max-width: 520px) { .howto { gap: 14px; } }
 .contact { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 32px; }
 .contact-rows { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .contact-rows p { margin: 0; display: grid; grid-template-columns: 96px minmax(0, 1fr); align-items: baseline; gap: 12px; font-size: 16px; color: var(--fg); }
@@ -137,7 +137,7 @@ footer { text-align: center; color: var(--muted); font-size: 12px; letter-spacin
     <p>Click any design to open it, then use the arrows on the left and right of the screen to move between the three.</p>
   </section>
 
-  <p class="tip">Photos, logo colours, address, phone, opening hours and the 4.8★ rating are Sakura's own. The menu is transcribed from photos of Sakura's printed menus, so some prices may have changed since.</p>
+  <p class="tip">Photos, logo, address, phone, opening hours, rating and job listings are Sakura's own. The menus are demo examples to show the design; Sakura's real menu and prices will be added before launch.</p>
 
   <section class="contact" aria-label="Contact Yvis Hausen">
     <span class="studio" role="img" aria-label="Yvis Hausen"></span>
