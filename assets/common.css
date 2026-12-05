@@ -245,3 +245,11 @@ a { color: inherit; }
 .close-x:hover { background: #c8202f; transform: scale(1.06); }
 .close-x:focus-visible { outline: 2px solid #c8202f; outline-offset: 3px; }
 .close-x svg { width: 18px; height: 18px; }
+.jobs-intro p + p { margin-top: 12px; }
+.job-card h3 small { display: block; font-family: Jost, "Didact Gothic", system-ui, sans-serif; font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--sk-muted); margin-top: 8px; }
+/* Minimal Ink: uncropped photo on the left, intro on the right */
+.jobs-split { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 48px; align-items: center; max-width: 960px; margin: 0 auto 56px; }
+.jobs-split-img { width: 100%; height: auto; display: block; max-width: 100%; }
+.jobs-split .jobs-intro { text-align: left; margin: 0; max-width: none; }
+.jobs-split .jobs-intro p { margin: 0; }
+@media (max-width: 700px) { .jobs-split { grid-template-columns: minmax(0, 1fr); gap: 28px; } .jobs-split-img { max-width: 240px; margin: 0 auto; } }
