@@ -12,7 +12,7 @@
   var dir = parts.pop();
   var i = DESIGNS.indexOf(dir);
   if (i >= 0) {
-    var page = file.indexOf("menu") === 0 ? "menu.html" : "index.html";
+    var page = file.indexOf("menu") === 0 ? "menu.html" : file.indexOf("jobs") === 0 ? "jobs.html" : "index.html";
     var prev = DESIGNS[(i + DESIGNS.length - 1) % DESIGNS.length];
     var next = DESIGNS[(i + 1) % DESIGNS.length];
     var arrow = function (d) {
