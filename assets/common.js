@@ -23,6 +23,7 @@
     wrap.innerHTML =
       '<a class="sw sw-l" href="../' + prev + "/" + page + '" aria-label="Previous design">' + arrow("l") + "</a>" +
       '<a class="sw sw-r" href="../' + next + "/" + page + '" aria-label="Next design">' + arrow("r") + "</a>" +
+      '<a class="close-x" href="../index.html" aria-label="Close and go back to all designs" title="Back to all designs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></a>' +
       '<div class="sw-label">Design ' + (i + 1) + " of 3 · " + NAMES[i] + "</div>";
     while (wrap.firstChild) document.body.appendChild(wrap.firstChild);
     document.addEventListener("keydown", function (e) {

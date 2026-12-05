@@ -73,6 +73,15 @@ h1 { font-family: var(--display); font-style: italic; font-weight: 600; font-siz
 .howto p { margin: 0; font-family: var(--display); font-style: italic; font-weight: 600; font-size: clamp(26px, 4.2vw, 44px); line-height: 1.2; color: var(--fg); text-wrap: balance; min-width: 0; }
 .howto-arrows { flex: none; display: grid; place-items: center; width: clamp(64px, 9vw, 92px); height: clamp(64px, 9vw, 92px); border-radius: 50%; background: var(--accent); color: var(--bg); font-size: clamp(26px, 4vw, 38px); letter-spacing: .05em; }
 @media (max-width: 520px) { .howto { flex-direction: column; align-items: flex-start; } }
+.contact { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 32px; }
+.contact-rows { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.contact-rows p { margin: 0; display: grid; grid-template-columns: 96px minmax(0, 1fr); align-items: baseline; gap: 12px; font-size: 16px; color: var(--fg); }
+.c-vals { display: flex; flex-wrap: wrap; gap: 6px 12px; min-width: 0; }
+.contact-rows a { color: var(--fg); text-decoration: none; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.contact-rows a:hover { border-color: var(--accent); color: var(--accent); }
+.c-label { font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: var(--studio); }
+@media (max-width: 520px) { .c-sep { display: none; } }
+.c-sep { color: var(--muted); }
 .section-head { display: flex; flex-direction: column; gap: 6px; border-top: 1px solid var(--line); padding-top: 32px; }
 .section-head h2 { margin: 0; font-family: var(--display); font-style: italic; font-weight: 600; font-size: clamp(30px, 4.5vw, 40px); line-height: 1.1; }
 .section-head p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.6; max-width: 60ch; }
@@ -129,6 +138,14 @@ footer { text-align: center; color: var(--muted); font-size: 12px; letter-spacin
   </section>
 
   <p class="tip">Photos, logo colours, address, phone, opening hours and the 4.8★ rating are Sakura's own. The menu is transcribed from photos of Sakura's printed menus, so some prices may have changed since.</p>
+
+  <section class="contact" aria-label="Contact Yvis Hausen">
+    <span class="studio" role="img" aria-label="Yvis Hausen"></span>
+    <div class="contact-rows">
+      <p><span class="c-label">Studio</span><span class="c-vals"><a href="mailto:bureau@yvishausen.com">bureau@yvishausen.com</a></span></p>
+      <p><span class="c-label">Founder</span><span class="c-vals"><a href="mailto:apollonia@yvishausen.com">apollonia@yvishausen.com</a><span class="c-sep">·</span><a href="tel:+447427226798">+44 7427 226798</a></span></p>
+    </div>
+  </section>
 
   <footer>Created by Yvis Hausen</footer>
 </div>

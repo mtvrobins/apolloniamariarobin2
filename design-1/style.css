@@ -107,3 +107,4 @@ header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 60; 
 .hero-cta .line:hover { background: #111; color: #fff; }
 .hero-cta a:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
 html { scroll-padding-top: 90px; }
+header.top { padding-right: 60px; }

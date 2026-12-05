@@ -45,14 +45,12 @@
   var root = document.getElementById("jobs-root");
   if (!root) return;
   root.innerHTML =
-    '<aside class="demo-note" role="note"><span class="demo-tag">Demo jobs page · not for publishing</span>' +
-    '<p>These two roles come from Sakura\'s hiring post. The duties and requirements are example descriptions to confirm with Sakura before publishing.</p></aside>' +
-
     '<div class="jobs-intro">' +
       '<span class="sk-eyebrow">Careers · 採用</span>' +
       '<h2>We\'re hiring!</h2>' +
       '<p>Sakura is growing, and we\'re looking for two full-time chefs to join Head Chef Ohmar Velarde\'s kitchen on the Boulevard in Weston-super-Mare. If you love Japanese food and want to work somewhere guests rate 4.8★, we\'d love to hear from you.</p>' +
     '</div>' +
+    '<figure class="team-photo"><div data-img="team"></div><figcaption>Meet the Sakura team</figcaption></figure>' +
 
     '<div class="jobs-grid">' + JOBS.map(function (j, i) {
       return '<article class="job-card" aria-labelledby="job-' + i + '">' +
@@ -81,6 +79,9 @@
       '<p>Press <b>Apply now</b> on the role you want, or send your CV to <a href="mailto:' + EMAIL + '">' + EMAIL + '</a>. ' +
       'You can also call us on <a href="tel:+441934418388">01934 418388</a> or drop your CV in at 36 Boulevard, Weston-super-Mare, BS23 1NF.</p>' +
     '</div>' +
+
+    '<aside class="demo-note" style="margin:48px auto 0" role="note"><span class="demo-tag">Demo jobs page · not for publishing</span>' +
+    '<p>These two roles come from Sakura\'s hiring post. The duties and requirements are example descriptions to confirm with Sakura before publishing.</p></aside>' +
 
     '<dialog class="apply-dialog" aria-labelledby="apply-title">' +
       '<span class="mon" aria-hidden="true"></span>' +

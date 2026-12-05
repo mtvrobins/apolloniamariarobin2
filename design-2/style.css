@@ -69,3 +69,5 @@ footer.foot .mon { width: 42px; height: 42px; display: block; margin: 0 auto 14p
 /* shared sections, Design 2 look */
 body { --sk-bg: #121010; --sk-alt: #1b1617; --sk-fg: #f1eaea; --sk-muted: #b9abad; --sk-accent: #ec9aa4; --sk-line: #3a2c2f; --sk-head: "Noto Serif JP", Georgia, serif; }
 .sk .map-foot { color: #ddd; }
+header.bar { padding-right: 76px; }
+@media (max-width: 860px) { header.bar { padding-right: 68px; } }
