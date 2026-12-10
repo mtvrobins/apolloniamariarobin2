@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Miss Pem Flowers</title>
-<meta name="claude:search" content="A black, green and ivory website for Miss Pem Flowers, an award-winning florist on Blackstock Road, Finsbury Park, London. It leads with the Englands Business Awards 2025 Best Florist (London North) badge, shows signature rose bouquets, the award certificate and ceremony, services, the shop front, a gallery and an order enquiry form.">
+<meta name="claude:search" content="A black, green and ivory website for Miss Pem Flowers, an award-winning florist on Blackstock Road, Highbury, London. It leads with the Englands Business Awards 2025 Best Florist (London North) badge, shows signature rose bouquets, the award certificate and ceremony, services, the shop front, a gallery and an order enquiry form.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Miss Pem Flowers, Blackstock Road, Finsbury Park. Winner of Best Florist, London North, at the Englands Business Awards 2025.">
+<meta name="description" content="Miss Pem Flowers, Blackstock Road, Highbury N5. Open 7 days, with delivery. Winner of Best Florist, London North, at the Englands Business Awards 2025.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -66,6 +66,10 @@ nav a.btn{padding:11px 20px; font-size:12px}
 .hero .logo{width:min(520px,100%)}
 .hero .lead{font-size:18px; color:#d4d3c8; max-width:480px; margin:34px 0 0}
 .hero .btns{display:flex; gap:14px; flex-wrap:wrap; margin-top:36px}
+.rating{display:inline-flex; align-items:center; gap:10px; margin-top:30px; text-decoration:none; font-size:14px; color:#d4d3c8}
+.rating .stars{color:var(--gold); letter-spacing:.12em; font-size:16px}
+.rating b{font-weight:600; color:var(--ivory)}
+.rating:hover{color:var(--sage)}
 .hero figure{margin:0; position:relative}
 .hero figure img{width:100%}
 .hero figure::before{content:""; position:absolute; inset:-18px 18px 18px -18px; border:1px solid var(--green); z-index:-1}
@@ -77,10 +81,22 @@ nav a.btn{padding:11px 20px; font-size:12px}
 .marquee .track{display:flex; gap:44px; white-space:nowrap; font-family:var(--serif); font-size:clamp(28px,3.6vw,46px); font-style:italic; will-change:transform}
 .marquee span::after{content:"✦"; font-style:normal; font-size:.45em; color:var(--sage); margin-left:44px; vertical-align:middle}
 
+/* about */
+.about{padding-bottom:40px}
+.about .big{font-family:var(--serif); font-weight:300; font-size:clamp(34px,4.4vw,60px); line-height:1.12; margin:26px 0 50px; max-width:1050px}
+.about .big em{color:var(--sage)}
+.about .cols{display:grid; grid-template-columns:1fr 1fr; gap:60px; max-width:1050px}
+.about .cols p{margin:0; color:var(--muted); font-size:17px}
+.ticks{list-style:none; padding:0; margin:50px 0 0; display:flex; flex-wrap:wrap; gap:12px}
+.ticks li{border:1px solid var(--line); padding:10px 18px; font-size:12px; letter-spacing:.2em; text-transform:uppercase; border-radius:999px}
+.ticks li::before{content:"✦ "; color:var(--sage)}
+
 /* signature row */
+.sig{padding-top:90px}
 .sig .head{display:flex; justify-content:space-between; align-items:end; gap:40px; margin-bottom:60px; flex-wrap:wrap}
 .sig .head p{max-width:400px; color:var(--muted); margin:0}
 .sig .head h2{margin-top:18px}
+@media (max-width:960px){.about .cols{grid-template-columns:1fr; gap:22px}}
 .row3{display:grid; grid-template-columns:.86fr 1.01fr .86fr; gap:22px; align-items:start}
 .row3 figure{margin:0}
 .row3 figure:nth-child(2){margin-top:80px}
@@ -102,7 +118,7 @@ nav a.btn{padding:11px 20px; font-size:12px}
 .frames figcaption{font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-top:12px}
 
 /* services */
-.svc{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:28px; align-items:start}
+.svc{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; align-items:start; max-width:1000px; margin:0 auto}
 .sv{border:1px solid var(--line); background:var(--black-2); transition:border-color .4s, transform .5s var(--ease)}
 .sv:hover{border-color:var(--sage); transform:translateY(-6px)}
 .sv .tx{padding:30px 30px 34px}
@@ -131,6 +147,13 @@ nav a.btn{padding:11px 20px; font-size:12px}
 .visit .btn.solid:hover{background:var(--green); border-color:var(--green)}
 .visit .btn.line{color:var(--black); border-color:var(--black)}
 .visit .btn.line:hover{background:var(--black); color:var(--ivory)}
+
+/* reviews */
+.reviews{background:var(--green-2); text-align:center; padding:100px 0}
+.reviews .score{font-family:var(--serif); font-size:clamp(90px,12vw,150px); line-height:1; font-weight:300}
+.reviews .stars{color:var(--gold); font-size:28px; letter-spacing:.2em; margin:8px 0 14px}
+.reviews p{color:#cfd3c4; margin:0 0 30px}
+.reviews b{color:var(--ivory); font-weight:500}
 
 /* gallery */
 .gal{columns:4 220px; column-gap:16px}
@@ -219,6 +242,7 @@ dialog.done p{color:var(--muted); margin:0 0 24px}
     <a class="mark" href="#top" aria-label="Miss Pem Flowers, home"><img src="images/peony-ivory.png" alt=""><span>MISS PEM<small>FLOWERS</small></span></a>
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
     <nav id="nav">
+      <a href="#about">About</a>
       <a href="#award">Award</a>
       <a href="#flowers">Flowers</a>
       <a href="#visit">Visit</a>
@@ -236,11 +260,12 @@ dialog.done p{color:var(--muted); margin:0 0 24px}
         <p><strong>Best <em>Florist</em></strong>London North · 2025</p>
       </div>
       <img class="logo fade" style="--d:.2s" src="images/logo-ivory.png" alt="Miss Pem Flowers">
-      <p class="lead up" style="--d:.4s">Award-winning bouquets, statement roses and heartfelt tributes, made by hand on Blackstock Road, Finsbury Park.</p>
+      <p class="lead up" style="--d:.4s">Award-winning bouquets, statement roses and heartfelt tributes, handmade on Blackstock Road, Highbury N5. Open 7 days a week, with delivery.</p>
       <div class="btns up" style="--d:.55s">
         <a class="btn solid" href="#order">Order flowers</a>
         <a class="btn line" href="tel:+442035382296">020 3538 2296</a>
       </div>
+      <a class="rating up" style="--d:.7s" href="https://www.google.com/maps/search/?api=1&amp;query=Miss+Pem+Florist+Finsbury+Park" target="_blank" rel="noopener"><span class="stars" aria-hidden="true">★★★★★</span><b>4.8</b> from 155 Google reviews</a>
     </div>
     <figure class="reveal" style="--d:.2s">
       <img src="images/pem-red-roses.jpg" alt="Pem holding a huge bouquet of red roses wrapped in white paper on Blackstock Road">
@@ -250,8 +275,20 @@ dialog.done p{color:var(--muted); margin:0 0 24px}
 </section>
 
 <div class="marquee" aria-hidden="true"><div class="track" id="track">
-  <span>Hand-tied bouquets</span><span>Statement roses</span><span>Funeral tributes</span><span>Birthdays</span><span>Anniversaries</span><span>Just because</span><span>Finsbury Park</span><span>Hand-tied bouquets</span><span>Statement roses</span><span>Funeral tributes</span><span>Birthdays</span><span>Anniversaries</span>
+  <span>Hand-tied bouquets</span><span>Fresh &amp; dried flowers</span><span>Weddings</span><span>Funeral tributes</span><span>Gifts &amp; homeware</span><span>Open 7 days</span><span>Highbury N5</span><span>Hand-tied bouquets</span><span>Statement roses</span><span>Funeral tributes</span><span>Birthdays</span><span>Anniversaries</span>
 </div></div>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <span class="kick up">Welcome to Miss Pem</span>
+    <p class="big up" style="--d:.1s">Your friendly neighbourhood florist in the heart of <em>Highbury</em>, making beautiful, handcrafted flowers for every occasion.</p>
+    <div class="cols">
+      <p class="up" style="--d:.2s">Whether it's a birthday, an anniversary, a wedding, or simply a treat to brighten your home, we believe flowers bring joy and colour to everyday life, and our goal is to share that happiness with our community.</p>
+      <p class="up" style="--d:.3s">From elegant bouquets and seasonal blooms to thoughtful gifts and unique homeware, everything we do is designed with care and creativity. Whatever you need, our team is here to make every arrangement special.</p>
+    </div>
+    <ul class="ticks up" style="--d:.4s"><li>Fresh &amp; dried flowers</li><li>Open 7 days a week</li><li>Delivery service</li><li>Award-winning florist</li></ul>
+  </div>
+</section>
 
 <section class="sig">
   <div class="wrap">
@@ -296,9 +333,10 @@ dialog.done p{color:var(--muted); margin:0 0 24px}
       <p>Pop into the shop, or call ahead and Pem will have something beautiful ready for you.</p>
     </div>
     <div class="svc">
-      <article class="sv up"><img src="images/shop-flowers.jpg" alt="Protea, sweet peas, roses and astilbe in the shop"><div class="tx"><span class="n">01</span><h3>Bouquets &amp; gifts</h3><p>Hand-tied bouquets for birthdays, anniversaries, new babies, or just because. Tell us who it's for and we'll make it personal.</p><a href="#order">Order a bouquet</a></div></article>
-      <article class="sv up" style="--d:.12s"><img src="images/white-yellow.jpg" alt="White and yellow chrysanthemums with a white rose, solidago and eucalyptus"><div class="tx"><span class="n">02</span><h3>Occasions</h3><p>Flowers for celebrations and special days, from a single showstopper to a few arrangements. Call to talk through your ideas.</p><a href="tel:+442035382296">Call the shop</a></div></article>
-      <article class="sv up" style="--d:.24s"><img src="images/gates-tribute.jpg" alt="A gates of heaven funeral tribute in white chrysanthemums with red roses and anthuriums"><div class="tx"><span class="n">03</span><h3>Funeral tributes</h3><p>Wreaths, sprays and bespoke tributes, made with care. Pem will help you choose something fitting.</p><a href="tel:+442035382296">Speak to Pem</a></div></article>
+      <article class="sv up"><img src="images/shop-flowers.jpg" alt="Protea, sweet peas, roses and astilbe in the shop"><div class="tx"><span class="n">01</span><h3>Bouquets, gifts &amp; homeware</h3><p>Fresh and dried flowers, hand-tied bouquets and seasonal blooms, plus thoughtful gifts and unique homeware. For birthdays, anniversaries, or simply to brighten your home.</p><a href="#order">Order a bouquet</a></div></article>
+      <article class="sv up" style="--d:.12s"><img src="images/white-yellow.jpg" alt="White and yellow chrysanthemums with a white rose, solidago and eucalyptus"><div class="tx"><span class="n">02</span><h3>Weddings &amp; occasions</h3><p>Flowers for your wedding and every special day, made to your colours and style. Call to talk through your ideas.</p><a href="tel:+442035382296">Call the shop</a></div></article>
+      <article class="sv up"><img src="images/gates-tribute.jpg" alt="A gates of heaven funeral tribute in white chrysanthemums with red roses and anthuriums"><div class="tx"><span class="n">03</span><h3>Funeral tributes</h3><p>Wreaths, sprays and bespoke tributes, made with care. Pem will help you choose something fitting.</p><a href="tel:+442035382296">Speak to Pem</a></div></article>
+      <article class="sv up" style="--d:.12s"><img src="images/sunflowers.jpg" alt="Sunflowers, chrysanthemum, safflower and peonies wrapped in kraft paper"><div class="tx"><span class="n">04</span><h3>Business &amp; events</h3><p>Stunning floral displays for offices, events and local venues, one-off or regular.</p><a href="#order">Enquire for your business</a></div></article>
     </div>
   </div>
 </section>
@@ -308,16 +346,26 @@ dialog.done p{color:var(--muted); margin:0 0 24px}
     <div class="up">
       <span class="kick">Visit the shop</span>
       <h2>Find us on <em>Blackstock Road</em></h2>
-      <p>Look for the black shop front with the ivy arch and buckets of flowers outside. Come in, have a look around and pick your favourites, or let Pem put something together for you.</p>
+      <p>Look for the black shop front with the ivy arch and buckets of flowers outside, in Highbury N5. We're open 7 days a week: come in, have a look around and pick your favourites, or let Pem put something together for you.</p>
       <div class="addr">
-        <div><span>Address</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Miss+Pem+Flowers+223+Blackstock+Rd+London+N5+2LL" target="_blank" rel="noopener">223 Blackstock Rd, London N5 2LL</a></div>
+        <div><span>Address</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Miss+Pem+Florist+223+Blackstock+Rd+London+N5+2LL" target="_blank" rel="noopener">223 Blackstock Rd, London N5 2LL</a></div>
+        <div><span>Open</span>7 days a week</div>
+        <div><span>Delivery</span>Delivery service available</div>
         <div><span>Phone</span><a href="tel:+442035382296">020 3538 2296</a></div>
-        <div><span>Instagram</span><a href="https://www.instagram.com/misspem_flowers/" target="_blank" rel="noopener">@misspem_flowers</a></div>
       </div>
-      <a class="btn solid" href="https://www.google.com/maps/search/?api=1&amp;query=Miss+Pem+Flowers+223+Blackstock+Rd+London+N5+2LL" target="_blank" rel="noopener">Get directions</a>
+      <a class="btn solid" href="https://www.google.com/maps/search/?api=1&amp;query=Miss+Pem+Florist+223+Blackstock+Rd+London+N5+2LL" target="_blank" rel="noopener">Get directions</a>
       <a class="btn line" href="tel:+442035382296" style="margin:10px 0 0 6px">Call ahead</a>
     </div>
     <figure class="reveal" style="margin:0"><img src="images/shop-front-award.jpg" alt="Pem outside the Miss Pem shop front holding her award certificate"></figure>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="wrap up">
+    <div class="score">4.8</div>
+    <div class="stars" aria-label="4.8 out of 5 stars">★★★★★</div>
+    <p>Rated 4.8 out of 5 from <b>155 Google reviews</b></p>
+    <a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=Miss+Pem+Florist+Finsbury+Park" target="_blank" rel="noopener">Read the reviews</a>
   </div>
 </section>
 
@@ -346,10 +394,10 @@ dialog.done p{color:var(--muted); margin:0 0 24px}
     <div class="up">
       <span class="kick">Order</span>
       <h2>Let's make something <em>gorgeous</em></h2>
-      <p>Call the shop, drop by, or send a message below and Pem will get back to you.</p>
+      <p>Call the shop, drop by (we're open 7 days a week), or send a message and Pem will get back to you. Ask about delivery.</p>
       <div class="addr">
         <div><span>Phone</span><a href="tel:+442035382296">020 3538 2296</a></div>
-        <div><span>Shop</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Miss+Pem+Flowers+223+Blackstock+Rd+London+N5+2LL" target="_blank" rel="noopener">223 Blackstock Rd, N5 2LL</a></div>
+        <div><span>Shop</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Miss+Pem+Florist+223+Blackstock+Rd+London+N5+2LL" target="_blank" rel="noopener">223 Blackstock Rd, N5 2LL</a></div>
         <div><span>Instagram</span><a href="https://www.instagram.com/misspem_flowers/" target="_blank" rel="noopener">@misspem_flowers</a></div>
       </div>
     </div>
@@ -360,20 +408,21 @@ dialog.done p{color:var(--muted); margin:0 0 24px}
         <label for="f-phone">Phone<input id="f-phone" type="tel" required autocomplete="tel"></label>
       </div>
       <div class="row">
-        <label for="f-what">I'd like<select id="f-what"><option>A bouquet</option><option>Roses</option><option>Flowers for an occasion</option><option>A funeral tribute</option><option>Something else</option></select></label>
+        <label for="f-what">I'd like<select id="f-what"><option>A bouquet</option><option>Roses</option><option>Flowers for an occasion</option><option>Wedding flowers</option><option>A funeral tribute</option><option>Business or event flowers</option><option>Dried flowers</option><option>Something else</option></select></label>
         <label for="f-date">Date needed<input id="f-date" type="date"></label>
       </div>
+      <label for="f-how">Collection or delivery<select id="f-how"><option>Collect from the shop</option><option>Delivery</option><option>Not sure yet</option></select></label>
       <label for="f-msg">Message<textarea id="f-msg" placeholder="Who it's for, colours, budget, a note for the card…"></textarea></label>
       <button class="btn solid" type="submit">Send enquiry</button>
     </form>
   </div>
-  <div class="demo"><b>Demo website</b><br>Photos come from Miss Pem Flowers' own Instagram. The award details are taken from the 2025 certificate. Opening hours, delivery and prices will be added once confirmed.</div>
+  <div class="demo"><b>Demo website</b><br>Photos come from Miss Pem Flowers' own Instagram. The award details are taken from the 2025 certificate and the rating from Google. Exact opening times, delivery areas and prices will be added once confirmed.</div>
 </section>
 
 <footer>
   <img class="logo" src="images/logo-ivory.png" alt="Miss Pem Flowers">
   <img class="eba" src="images/eba-winner.png" alt="Englands Business Awards 2025 Winner">
-  <p>223 Blackstock Rd, London N5 2LL · 020 3538 2296 · @misspem_flowers</p>
+  <p>223 Blackstock Rd, Highbury, London N5 2LL · Open 7 days · 020 3538 2296 · @misspem_flowers</p>
   <div class="credit">Created by Yvis Hausen</div>
 </footer>
 
