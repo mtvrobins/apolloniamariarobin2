@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Poplar Farm Weddings</title>
-<meta name="claude:search" content="A wedding venue website for a family-run countryside farm. Visitors browse the field and orchard, two wedding packages, overnight camping, couple reviews and a photo gallery, then send an enquiry. Cream, sage and forest green with elegant serif type and full-width photos, like a boutique venue brochure.">
+<meta name="claude:search" content="A wedding venue website for a family-run Somerset farm with a field, orchard and lily lake. Visitors browse the field and orchard, two wedding packages, overnight camping, couple reviews and a photo gallery, then send an enquiry. Cream, sage and forest green with elegant serif type and full-width photos, like a boutique venue brochure.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Poplar Farm: a family-run smallholding and outdoor wedding venue you can truly make your own.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,8 +13,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;
-  --cream:#f7f2ea; --linen:#efe6d8; --canvas:#d9b778; --sage:#9aa892; --sage-d:#5f6d5a;
-  --forest:#22291f; --ink:#2b2a26; --muted:#6c675e; --gold:#b48a4a; --line:#ddd2c1;
+  --cream:#f7f2ea; --linen:#efe6d8; --canvas:#d9b778; --sage:#609b8e; --sage-d:#3f7a6d;
+  --forest:#1d332e; --ink:#2b2a26; --muted:#6c675e; --gold:#b48a4a; --line:#ddd2c1;
   --serif:"Cormorant Garamond", Georgia, serif; --sans:"Jost", system-ui, sans-serif; --script:"Pinyon Script", cursive;
 }
 *{box-sizing:border-box}
@@ -186,6 +186,26 @@ footer .fcontact{margin:6px 0 0; font-size:15px; color:#cfc8ba}
   .packages{padding-bottom:90px}
 }
 
+.brand.logo img{height:66px; width:auto; border-radius:4px; box-shadow:0 4px 18px rgba(0,0,0,.18); transition:height .4s}
+header.nav.solid .brand.logo img{height:50px; box-shadow:none}
+.brand.logo.big img{height:120px; margin:0 auto}
+.cere{background:var(--linen); padding:130px 0}
+.cere-grid{display:grid; grid-template-columns:1.1fr 1fr 1fr; gap:26px; align-items:center}
+.cere-txt{padding-right:30px}
+.cere-txt h2{margin:16px 0 22px}
+.cere-txt p{color:var(--muted); margin:0 0 30px}
+.cere-grid img{width:100%; aspect-ratio:3/4; object-fit:cover}
+.cere-grid img:last-child{transform:translateY(46px)}
+.packages{padding-top:140px!important}
+@media (max-width:900px){
+  .cere{padding:90px 0}
+  .cere-grid{grid-template-columns:1fr 1fr; gap:14px}
+  .cere-txt{grid-column:1/-1; padding:0 0 20px}
+  .cere-grid img:last-child{transform:none}
+  .brand.logo img{height:52px}
+  .packages{padding-top:90px!important}
+}
+
 .demo{max-width:760px; margin:0 auto; text-align:center; font-size:13px; color:var(--muted); padding:60px 28px 0}
 .demo b{display:inline-block; font-size:10px; letter-spacing:.3em; text-transform:uppercase; color:var(--gold); border:1px solid var(--gold); padding:4px 10px; margin-bottom:10px; font-weight:400}
 
@@ -242,11 +262,11 @@ dialog.done p{color:var(--muted); margin:0 0 26px}
 
 <header class="nav" id="nav">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Poplar Farm, home"><b>Poplar Farm</b><span>Weddings &amp; celebrations</span></a>
+    <a class="brand logo" href="#top" aria-label="Poplar Farm, home"><img src="images/logo.jpg" alt="Poplar Farm: field hire for weddings and events"></a>
     <button class="burger" aria-label="Open menu" aria-expanded="false" id="burger">&#9776;</button>
     <nav class="links" id="links">
-      <a href="#welcome">The farm</a>
       <a href="#venue">The venue</a>
+      <a href="#ceremony">Ceremonies</a>
       <a href="#packages">Packages</a>
       <a href="#reviews">Reviews</a>
       <a href="#gallery">Gallery</a>
@@ -258,9 +278,9 @@ dialog.done p{color:var(--muted); margin:0 0 26px}
 <section class="hero" id="top">
   <img src="images/tipi-tables.jpg" alt="Tipis dressed for a wedding breakfast at Poplar Farm, with round tables, wildflowers and bunting">
   <div class="inner">
-    <span class="eyebrow">Countryside weddings · Family run</span>
+    <span class="eyebrow">Kingston Seymour · Somerset</span>
     <h1>A venue you can <em>truly</em> make your own</h1>
-    <p>Dreaming of a colourful, cosy and unique wedding? Poplar Farm is a family-run smallholding with a three-acre field and a one-acre orchard, ready to become whatever you imagine.</p>
+    <p>Dreaming of a colourful, cosy and unique wedding? A three-acre field among ancient Somerset cider orchards, with a lily-covered lake and room for whatever you imagine.</p>
     <div class="btns">
       <a class="btn fill" href="#enquire">Check your date</a>
       <a class="btn ghost" href="#packages">See the packages</a>
@@ -271,12 +291,13 @@ dialog.done p{color:var(--muted); margin:0 0 26px}
 
 <section class="welcome" id="welcome">
   <div class="wrap grid">
-    <div class="frame reveal"><img src="images/farmhouse-tractor.jpg" alt="The Poplar Farm farmhouse in spring, with a vintage blue tractor on the lawn"></div>
+    <div class="frame reveal"><img src="images/lake-tipis.jpg" alt="Two tipis in the Poplar Farm field beside the lily lake on a summer evening"></div>
     <div class="reveal">
       <span class="eyebrow">Welcome to Poplar Farm</span>
       <h2>Your wedding, <em>this way</em></h2>
       <p>Are you looking for an outdoor venue for your wedding? A venue you can truly make your own?</p>
-      <p>Poplar Farm is a family-run smallholding in the countryside. We give you the space, the lighting, the power and the time, and you bring the rest: your style, your suppliers and all the people you love.</p>
+      <p>Poplar Farm is a family-run smallholding in Kingston Seymour, with cider apple orchards and livestock. Our beautiful, flat three-acre field sits among ancient Somerset orchards, beside a small lake that fills with water lilies every summer.</p>
+      <p>We give you the space, the lighting, the power and the time. You bring the rest: your style, your suppliers and all the people you love.</p>
       <p>Many of our couples choose a relaxed, festival-style day, with tipis in the field, fire pits glowing and guests camping under the stars.</p>
       <div class="sig">Anna &amp; Neil</div>
     </div>
@@ -295,15 +316,28 @@ dialog.done p{color:var(--muted); margin:0 0 26px}
     <div class="feats">
       <div class="feat reveal"><span class="num">i.</span><h3>Three-acre field</h3><p>Seven days of exclusive access, so there's plenty of time to set up before your day and clear up after.</p><div class="rule"></div></div>
       <div class="feat reveal"><span class="num">ii.</span><h3>One-acre orchard</h3><p>A stunning orchard with play equipment for younger guests, and a cosy shed bar with fridge, urn and sockets.</p><div class="rule"></div></div>
-      <div class="feat reveal"><span class="num">iii.</span><h3>A blank canvas</h3><p>Festoon lighting, fire pits, electricity and water are all there. Everything else is entirely up to you.</p><div class="rule"></div></div>
+      <div class="feat reveal"><span class="num">iii.</span><h3>The lily lake</h3><p>A small lake covered in water lilies through the summer, for photos your guests will talk about for years.</p><div class="rule"></div></div>
     </div>
     <figure class="wide reveal">
-      <img src="images/tipi-tables.jpg" alt="Inside the tipis: round tables laid for a wedding breakfast">
-      <figcaption>A wedding breakfast under canvas, sunlight through the tipis.</figcaption>
+      <img src="images/band.jpg" alt="A big band playing under a mirror ball in the tipi" style="object-position:50% 55%">
+      <figcaption>A blank canvas: bring a band, a mirror ball, and anything else you dream up.</figcaption>
     </figure>
   </div>
 </section>
 
+
+<section class="cere" id="ceremony">
+  <div class="wrap cere-grid">
+    <div class="cere-txt">
+      <span class="eyebrow">Ceremonies</span>
+      <h2>Say <em>"I do"</em> your way</h2>
+      <p>Exchange vows beneath the trees, or walk down an aisle of pom-poms and fairy lights in the tipi. However you picture the moment, the field is yours to set the scene.</p>
+      <a class="btn dark" href="#enquire">Arrange a visit</a>
+    </div>
+    <img src="images/ceremony-kiss.jpg" alt="Newlyweds kiss in the aisle at an outdoor ceremony under the trees">
+    <img src="images/ceremony-aisle.jpg" alt="A bride and groom walk back down a colourful tipi aisle, smiling">
+  </div>
+</section>
 
 <section class="packages" id="packages">
   <div class="wrap">
@@ -360,7 +394,7 @@ dialog.done p{color:var(--muted); margin:0 0 26px}
 
 <section class="stay">
   <div class="wrap stay-grid">
-    <img class="reveal" src="images/dancefloor.jpg" alt="Guests dancing late into the night in the tipi">
+    <img class="reveal" src="images/champagne.jpg" alt="Bride and groom spraying champagne outside the tipi at night" style="object-position:50% 30%">
     <div class="reveal">
       <span class="eyebrow">Optional extra</span>
       <h2>Don't want the party <em>to end?</em></h2>
@@ -407,10 +441,10 @@ dialog.done p{color:var(--muted); margin:0 0 26px}
       <button class="a"><img src="images/tipi-tables.jpg" alt="Tipi wedding breakfast"></button>
       <button class="b"><img src="images/bride-dance.jpg" alt="Bride and bridesmaids dancing"></button>
       <button><img src="images/farmhouse-tractor.jpg" alt="The farmhouse and vintage tractor"></button>
-      
-      <button><img src="images/groom-dance.jpg" alt="Guests dancing in cowboy hats"></button>
-      <button class="d" style="grid-column:span 2"><img src="images/dancefloor.jpg" alt="Line dancing in the tipi" style="object-position:50% 30%"></button>
-      <button style="grid-column:span 2"><img src="images/welcome-sign.jpg" alt="Welcome to Poplar Farm sign" style="object-position:50% 40%"></button>
+      <button><img src="images/bus.jpg" alt="A vintage red and cream double-decker bus on the farm track"></button>
+      <button><img src="images/welcome-sign.jpg" alt="Welcome to Poplar Farm sign"></button>
+      <button><img src="images/dancefloor.jpg" alt="Line dancing in the tipi"></button>
+      <button style="grid-column:span 2"><img src="images/welcome-sign-2.jpg" alt="Chalkboard welcome sign for a wedding, this way" style="object-position:50% 45%"></button>
     </div>
   </div>
 </section>
@@ -426,6 +460,7 @@ dialog.done p{color:var(--muted); margin:0 0 26px}
         <div><span>Email</span><a href="mailto:poplar.farm.ks@gmail.com">poplar.farm.ks@gmail.com</a></div>
         <div><span>Instagram</span><a href="https://www.instagram.com/poplar.farm/" target="_blank" rel="noopener">@poplar.farm</a></div>
         <div><span>Messenger</span>Poplar Farm</div>
+        <div><span>Find us</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Poplar+Farm+Kingston+Seymour+BS21+6UN" target="_blank" rel="noopener">Kingston Seymour, BS21 6UN</a></div>
       </div>
     </div>
     <form class="reveal" id="form">
@@ -446,13 +481,13 @@ dialog.done p{color:var(--muted); margin:0 0 26px}
       <button class="btn dark" type="submit">Send enquiry</button>
     </form>
   </div>
-  <div class="demo"><b>Demo website</b><br>Photos, packages and reviews come from Poplar Farm's own posts. Prices and directions will be added before the site goes live.</div>
+  <div class="demo"><b>Demo website</b><br>Photos, packages and reviews come from Poplar Farm's own posts. Prices and a video of the field will be added before the site goes live.</div>
 </section>
 
 <footer>
-  <a class="brand" href="#top"><b>Poplar Farm</b><span>Weddings &amp; celebrations</span></a>
+  <a class="brand logo big" href="#top"><img src="images/logo.jpg" alt="Poplar Farm: field hire for weddings and events"></a>
   <div class="tag">A venue you can truly make your own</div>
-  <p class="fcontact">07812 766942 · poplar.farm.ks@gmail.com</p>
+  <p class="fcontact">Poplar Farm, Kingston Seymour, Somerset BS21 6UN<br>07812 766942 · poplar.farm.ks@gmail.com</p>
   <div class="flinks"><a href="#venue">The venue</a><a href="#packages">Packages</a><a href="#gallery">Gallery</a><a href="#enquire">Enquire</a><a href="https://www.instagram.com/poplar.farm/" target="_blank" rel="noopener">Instagram</a></div>
   <div class="credit">Created by Yvis Hausen</div>
 </footer>
