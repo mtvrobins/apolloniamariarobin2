@@ -163,6 +163,10 @@ dialog.done::backdrop{background:rgba(20,24,20,.55)}
 dialog.done h3{font-size:30px; margin-bottom:10px}
 dialog.done p{color:var(--muted); margin:0 0 22px}
 
+.logo.brandmark img{height:78px; width:auto; border-radius:4px}
+.logo.brandmark.big img{height:auto; width:min(320px,80vw); border-radius:6px; margin:0 auto}
+.happy{background:var(--blush)}
+.happy .gal{columns:4 200px}
 /* scroll animations */
 .js .up{opacity:0; transform:translateY(34px); transition:opacity 1s var(--ease), transform 1s var(--ease); transition-delay:var(--d,0s)}
 .js .up.in{opacity:1; transform:none}
@@ -173,6 +177,8 @@ dialog.done p{color:var(--muted); margin:0 0 22px}
 
 @media (max-width:900px){
   body{font-size:16px}
+  .logo.brandmark img{height:52px}
+  .happy .gal{columns:2}
   section{padding:80px 0}
   .burger{display:block}
   nav{display:none; position:absolute; top:100%; left:0; right:0; background:var(--cream); flex-direction:column; padding:24px; gap:18px; border-bottom:1px solid var(--line)}
@@ -198,12 +204,13 @@ dialog.done p{color:var(--muted); margin:0 0 22px}
 
 <header id="hdr">
   <div class="wrap">
-    <a class="logo" href="#top">Keeds Farm Flowers<small>Long Ashton · Bristol</small></a>
+    <a class="logo brandmark" href="#top" aria-label="Keeds Farm Flowers, home"><img src="images/logo.jpg" alt="Keeds Farm Flowers logo"></a>
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
     <nav id="nav">
       <a href="#about">Our story</a>
       <a href="#flowers">Flowers</a>
       <a href="#delivery">Delivery</a>
+      <a href="#customers">Customers</a>
       <a href="#gallery">Gallery</a>
       <a href="#contact" class="btn solid">Order flowers</a>
     </nav>
@@ -326,6 +333,31 @@ dialog.done p{color:var(--muted); margin:0 0 22px}
   </div>
 </section>
 
+<section class="happy" id="customers">
+  <div class="wrap">
+    <div class="head c up">
+      <span class="kick">Locally grown in Long Ashton</span>
+      <h2>Our happy <em>customers</em></h2>
+      <p>Smiles from the Tobacco Factory Sunday Market, Better Food and beyond.</p>
+    </div>
+    <div class="gal" id="happy">
+      <button><img src="images/customer-01.jpg" alt="A happy customer with a Keeds Farm Flowers bouquet"></button>
+      <button><img src="images/customer-02.jpg" alt="A happy customer with a Keeds Farm Flowers bouquet"></button>
+      <button><img src="images/customer-03.jpg" alt="A happy customer with a Keeds Farm Flowers bouquet"></button>
+      <button><img src="images/customer-04.jpg" alt="A happy customer with a Keeds Farm Flowers bouquet"></button>
+      <button><img src="images/customer-05.jpg" alt="A happy customer with a Keeds Farm Flowers bouquet"></button>
+      <button><img src="images/customer-06.jpg" alt="A happy customer with a Keeds Farm Flowers bouquet"></button>
+      <button><img src="images/customer-07.jpg" alt="A happy customer with a Keeds Farm Flowers bouquet"></button>
+      <button><img src="images/customer-08.jpg" alt="A happy customer with a Keeds Farm Flowers bouquet"></button>
+      <button><img src="images/customer-09.jpg" alt="A happy customer with a Keeds Farm Flowers bouquet"></button>
+      <button><img src="images/customer-10.jpg" alt="A happy customer with a Keeds Farm Flowers bouquet"></button>
+      <button><img src="images/customer-11.jpg" alt="A happy customer with a Keeds Farm Flowers bouquet"></button>
+      <button><img src="images/customer-12.jpg" alt="A happy customer with a Keeds Farm Flowers bouquet"></button>
+      <button><img src="images/customer-13.jpg" alt="A happy customer with a Keeds Farm Flowers bouquet"></button>
+    </div>
+  </div>
+</section>
+
 <section id="gallery">
   <div class="wrap">
     <div class="head c up">
@@ -377,7 +409,7 @@ dialog.done p{color:var(--muted); margin:0 0 22px}
 </section>
 
 <footer class="site">
-  <a class="logo" href="#top">Keeds Farm Flowers<small>Beautiful flowers grown on site</small></a>
+  <a class="logo brandmark big" href="#top"><img src="images/logo.jpg" alt="Keeds Farm Flowers logo"></a>
   <p>12 Warren Lane, Long Ashton, BS41 9DA<br>07989 709978 · sarah@keedsfarmflowers.co.uk</p>
   <div class="credit">Created by Yvis Hausen</div>
 </footer>
@@ -394,7 +426,7 @@ dialog.done p{color:var(--muted); margin:0 0 22px}
   const hdr=document.getElementById('hdr'), nav=document.getElementById('nav'), burger=document.getElementById('burger');
   burger.addEventListener('click',()=>{ const o=nav.classList.toggle('open'); burger.setAttribute('aria-expanded',o); });
   nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
-  document.querySelectorAll('#gal button').forEach((b,i)=>{ b.classList.add('up'); b.style.setProperty('--d',(i%3)*0.1+'s'); });
+  document.querySelectorAll('.gal button').forEach((b,i)=>{ b.classList.add('up'); b.style.setProperty('--d',(i%3)*0.1+'s'); });
   const items=[...document.querySelectorAll('.up,.bloom')];
   const check=()=>{ const vh=innerHeight; items.forEach(el=>{ if(!el.classList.contains('in') && el.getBoundingClientRect().top<vh*0.92) el.classList.add('in'); }); hdr.classList.toggle('scrolled',scrollY>10); };
   if('IntersectionObserver' in window){
@@ -404,7 +436,7 @@ dialog.done p{color:var(--muted); margin:0 0 22px}
   addEventListener('scroll',check,{passive:true}); check();
   let n=0; const t=setInterval(()=>{ n++; if(document.documentElement.scrollHeight<=innerHeight+20){ items.forEach(el=>el.classList.add('in')); clearInterval(t); } if(n>15) clearInterval(t); },700);
   const lb=document.getElementById('lb'), li=lb.querySelector('img');
-  document.querySelectorAll('#gal button').forEach(b=>b.addEventListener('click',()=>{ const i=b.querySelector('img'); li.src=i.src; li.alt=i.alt; lb.showModal(); }));
+  document.querySelectorAll('.gal button').forEach(b=>b.addEventListener('click',()=>{ const i=b.querySelector('img'); li.src=i.src; li.alt=i.alt; lb.showModal(); }));
   lb.addEventListener('click',()=>lb.close());
   const done=document.getElementById('done');
   document.getElementById('form').addEventListener('submit',function(e){ e.preventDefault(); done.showModal(); this.reset(); });
