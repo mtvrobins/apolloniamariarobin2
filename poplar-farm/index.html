@@ -63,7 +63,7 @@ header.nav.solid nav.links a{color:var(--forest)}
 header.nav.solid .burger{color:var(--forest)}
 
 /* Hero */
-.hero{position:relative; height:100svh; min-height:620px; color:#fff; display:grid; place-items:center; text-align:center; overflow:hidden; background:#2a2418}
+.hero{position:relative; height:100svh; min-height:620px; max-height:1100px; color:#fff; display:grid; place-items:center; text-align:center; overflow:hidden; background:#2a2418}
 .hero .bg{position:absolute; top:-6%; left:0; width:100%; height:112%; object-fit:cover; will-change:transform}
 .hero::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(25,22,16,.55) 0%,rgba(25,22,16,.25) 40%,rgba(25,22,16,.6) 100%)}
 .hero .inner{position:relative; z-index:2; padding:0 24px; max-width:900px; will-change:transform,opacity}
@@ -126,7 +126,7 @@ header.nav.solid .burger{color:var(--forest)}
 .cere-grid .c2{margin-top:80px}
 
 /* Packages */
-.packages{padding:130px 0; background:var(--linen)}
+.packages{padding:130px 0}
 .pk{display:grid; grid-template-columns:1fr 1fr; gap:30px; max-width:1000px; margin:0 auto}
 .card{background:#fff; padding:52px 48px; border:1px solid var(--line); display:flex; flex-direction:column; transition:transform .5s var(--ease), box-shadow .5s var(--ease), opacity 1.1s var(--ease)}
 .card:hover{transform:translateY(-6px); box-shadow:0 30px 60px rgba(29,51,46,.12)}
@@ -148,7 +148,7 @@ header.nav.solid .burger{color:var(--forest)}
 .callout a.tel{font-family:var(--serif); font-size:34px; text-decoration:none; color:var(--forest); display:inline-block; margin-top:10px; white-space:nowrap}
 
 /* Stay */
-.stay{padding:130px 0}
+.stay{padding:130px 0; background:var(--linen)}
 .stay-grid{display:grid; grid-template-columns:1fr 1fr; gap:90px; align-items:center}
 .stay .ph{width:100%; max-width:470px; justify-self:center}
 .stay img{width:100%; height:auto}
@@ -198,13 +198,19 @@ form .btn{width:100%; margin-top:6px}
 
 footer{background:var(--forest); color:#cfc8ba; text-align:center; padding:90px 0 0}
 footer .brand.logo{display:inline-block}
-footer .brand.logo img{height:120px; margin:0 auto}
 footer .tag{font-family:var(--serif); font-style:italic; font-size:22px; margin:26px 0 8px; color:#e4cf9f}
 footer .fcontact{margin:6px 0 0; font-size:15px}
 footer .flinks{display:flex; gap:28px; justify-content:center; flex-wrap:wrap; margin:30px 0 0; font-size:12px; letter-spacing:.24em; text-transform:uppercase}
 footer .flinks a{text-decoration:none}
 .credit{margin-top:70px; border-top:1px solid rgba(255,255,255,.1); padding:22px; font-size:11px; letter-spacing:.3em; text-transform:uppercase; color:#8f897c}
 
+.logos{padding:110px 0}
+.lg{display:grid; grid-template-columns:1fr 1fr; gap:30px}
+.lg figure{margin:0}
+.lg img{width:100%; height:auto; box-shadow:0 20px 50px rgba(29,51,46,.12)}
+.lg figcaption{margin-top:14px; text-align:center; font-size:12px; letter-spacing:.3em; text-transform:uppercase; color:var(--gold)}
+footer .brand.logo img{height:auto; width:min(340px,80vw); border-radius:6px}
+@media (max-width:900px){.lg{grid-template-columns:1fr} .logos{padding:80px 0}}
 dialog.done{border:0; padding:56px 48px; max-width:440px; text-align:center; background:var(--cream); color:var(--ink)}
 dialog.done::backdrop{background:rgba(20,18,14,.6)}
 dialog.done h3{font-size:34px; margin:6px 0 14px}
@@ -271,12 +277,13 @@ dialog.done p{color:var(--muted); margin:0 0 26px}
 <div class="progress" id="progress"></div>
 <header class="nav" id="nav">
   <div class="wrap">
-    <a class="brand logo" href="#top" aria-label="Poplar Farm, home"><img src="images/logo.jpg" alt="Poplar Farm: field hire for weddings and events"></a>
+    <a class="brand logo" href="#top" aria-label="Poplar Farm, home"><img src="images/logo-sage.jpg" alt="Poplar Farm: field hire for weddings and events"></a>
     <button class="burger" aria-label="Open menu" aria-expanded="false" id="burger">&#9776;</button>
     <nav class="links" id="links">
+      <a href="#welcome">The farm</a>
       <a href="#evening">Celebrate</a>
-      <a href="#venue">The venue</a>
       <a href="#ceremony">Ceremonies</a>
+      <a href="#venue">The venue</a>
       <a href="#packages">Packages</a>
       <a href="#reviews">Reviews</a>
       <a href="#gallery">Gallery</a>
@@ -299,6 +306,20 @@ dialog.done p{color:var(--muted); margin:0 0 26px}
   <span class="scroll">Scroll</span>
 </section>
 
+<section class="welcome" id="welcome">
+  <div class="wrap grid">
+    <div class="frame-wrap"><div class="frame rv-wipe"><img src="images/band.jpg" alt="A big band playing under a mirror ball in the tipi, with guests watching"></div></div>
+    <div class="rv-right">
+      <span class="eyebrow">Welcome to Poplar Farm</span>
+      <h2>Your wedding, <em>this way</em></h2>
+      <p>Are you looking for an outdoor venue for your wedding? A venue you can truly make your own?</p>
+      <p>Poplar Farm is a family-run smallholding in Kingston Seymour, with cider apple orchards and livestock. Our beautiful, flat three-acre field sits among ancient Somerset orchards, beside a small lake that fills with water lilies every summer.</p>
+      <p>It's a blank canvas: bring a band, a mirror ball and anything else you dream up. We give you the space, the lighting, the power and the time. You bring your style, your suppliers and all the people you love.</p>
+      <div class="sig">Anna &amp; Neil</div>
+    </div>
+  </div>
+</section>
+
 <section class="evening" id="evening">
   <div class="wrap">
     <div class="head rv-up">
@@ -315,17 +336,16 @@ dialog.done p{color:var(--muted); margin:0 0 26px}
   </div>
 </section>
 
-<section class="welcome" id="welcome">
-  <div class="wrap grid">
-    <div class="frame-wrap"><div class="frame rv-wipe"><img src="images/band.jpg" alt="A big band playing under a mirror ball in the tipi, with guests watching"></div></div>
-    <div class="rv-right">
-      <span class="eyebrow">Welcome to Poplar Farm</span>
-      <h2>Your wedding, <em>this way</em></h2>
-      <p>Are you looking for an outdoor venue for your wedding? A venue you can truly make your own?</p>
-      <p>Poplar Farm is a family-run smallholding in Kingston Seymour, with cider apple orchards and livestock. Our beautiful, flat three-acre field sits among ancient Somerset orchards, beside a small lake that fills with water lilies every summer.</p>
-      <p>It's a blank canvas: bring a band, a mirror ball and anything else you dream up. We give you the space, the lighting, the power and the time. You bring your style, your suppliers and all the people you love.</p>
-      <div class="sig">Anna &amp; Neil</div>
+<section class="cere" id="ceremony">
+  <div class="wrap cere-grid">
+    <div class="cere-txt rv-left">
+      <span class="eyebrow">Ceremonies</span>
+      <h2>Say <em>"I do"</em> your way</h2>
+      <p>Exchange vows beneath the trees, or walk down an aisle of pom-poms and fairy lights in the tipi. However you picture the moment, the field is yours to set the scene.</p>
+      <a class="btn dark" href="#enquire">Arrange a visit</a>
     </div>
+    <div class="rv-wipe" style="--d:.1s"><img src="images/ceremony-kiss.jpg" alt="Newlyweds kiss in the aisle at an outdoor ceremony under the trees"></div>
+    <div class="c2 rv-wipe" style="--d:.25s"><img src="images/ceremony-aisle.jpg" alt="A bride and groom walk back down a colourful tipi aisle, smiling"></div>
   </div>
 </section>
 
@@ -346,19 +366,6 @@ dialog.done p{color:var(--muted); margin:0 0 26px}
         <div class="feat rv-up" style="--d:.24s"><span class="num">iii.</span><h3>The lily lake</h3><p>A small lake covered in water lilies through the summer, for photos your guests will talk about for years.</p></div>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="cere" id="ceremony">
-  <div class="wrap cere-grid">
-    <div class="cere-txt rv-left">
-      <span class="eyebrow">Ceremonies</span>
-      <h2>Say <em>"I do"</em> your way</h2>
-      <p>Exchange vows beneath the trees, or walk down an aisle of pom-poms and fairy lights in the tipi. However you picture the moment, the field is yours to set the scene.</p>
-      <a class="btn dark" href="#enquire">Arrange a visit</a>
-    </div>
-    <div class="rv-wipe" style="--d:.1s"><img src="images/ceremony-kiss.jpg" alt="Newlyweds kiss in the aisle at an outdoor ceremony under the trees"></div>
-    <div class="c2 rv-wipe" style="--d:.25s"><img src="images/ceremony-aisle.jpg" alt="A bride and groom walk back down a colourful tipi aisle, smiling"></div>
   </div>
 </section>
 
@@ -405,18 +412,6 @@ dialog.done p{color:var(--muted); margin:0 0 26px}
   </div>
 </section>
 
-<section class="stay">
-  <div class="wrap stay-grid">
-    <div class="ph rv-wipe"><img src="images/champagne.jpg" alt="Bride and groom spraying champagne outside the tipi at night"></div>
-    <div class="rv-right">
-      <span class="eyebrow">Optional extra</span>
-      <h2>Don't want the party <em>to end?</em></h2>
-      <p>You and your guests can carry on the celebrations by staying overnight. Pitch your own tent, or hire something more glamorous from one of our trusted suppliers, and camp in the field.</p>
-      <p>Many couples love this for a festival-style wedding: breakfast round the fire pits the morning after.</p>
-    </div>
-  </div>
-</section>
-
 <section class="reviews" id="reviews">
   <div class="wrap">
     <div class="head rv-up">
@@ -426,6 +421,18 @@ dialog.done p{color:var(--muted); margin:0 0 26px}
     <div class="rv">
       <figure class="rv-up"><svg class="sprig"><use href="#sprig"/></svg><blockquote>“We feel very lucky to have found Poplar Farm to hold our wedding reception. It was the perfect venue for our chilled-out, festival-style wedding, and so many guests commented on what a find it was. Having the blank canvas to do exactly what we wanted, and in such lovely surroundings, really made the wedding the amazing day that it was.”</blockquote><figcaption>Mr &amp; Mrs S · August 2019</figcaption></figure>
       <figure class="rv-up" style="--d:.15s"><svg class="sprig"><use href="#sprig"/></svg><blockquote>“We had our June wedding at Poplar Farm and couldn't have asked for a better, more beautiful venue. We even delayed our wedding by a year to have a summer date at this beautiful farm. Anna and Neil were so accommodating, communicative and helpful, and went above and beyond. Wish we could do it all over again!”</blockquote><figcaption>Mr &amp; Mrs K · June 2023</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="stay">
+  <div class="wrap stay-grid">
+    <div class="ph rv-wipe"><img src="images/champagne.jpg" alt="Bride and groom spraying champagne outside the tipi at night"></div>
+    <div class="rv-right">
+      <span class="eyebrow">Optional extra</span>
+      <h2>Don't want the party <em>to end?</em></h2>
+      <p>You and your guests can carry on the celebrations by staying overnight. Pitch your own tent, or hire something more glamorous from one of our trusted suppliers, and camp in the field.</p>
+      <p>Many couples love this for a festival-style wedding: breakfast round the fire pits the morning after.</p>
     </div>
   </div>
 </section>
@@ -450,6 +457,14 @@ dialog.done p{color:var(--muted); margin:0 0 26px}
     </div>
   </div>
 </section>
+
+
+
+
+
+
+
+
 
 <section class="enquire" id="enquire">
   <div class="wrap grid">
@@ -486,8 +501,22 @@ dialog.done p{color:var(--muted); margin:0 0 26px}
   <div class="demo"><b>Demo website</b><br>Photos, video, packages and reviews come from Poplar Farm's own posts. Prices and guest numbers will be added once confirmed.</div>
 </section>
 
+<section class="logos">
+  <div class="wrap">
+    <div class="head rv-up">
+      <span class="eyebrow">Brand</span>
+      <h2>New <em>logo</em> options</h2>
+      <p>Two versions of the new Poplar Farm logo, for light and coloured backgrounds.</p>
+    </div>
+    <div class="lg">
+      <figure class="rv-up"><img src="images/logo-cream.jpg" alt="Poplar Farm logo on cream"><figcaption>Cream</figcaption></figure>
+      <figure class="rv-up" style="--d:.15s"><img src="images/logo-sage.jpg" alt="Poplar Farm logo on sage green"><figcaption>Sage</figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <footer>
-  <a class="brand logo" href="#top"><img src="images/logo.jpg" alt="Poplar Farm: field hire for weddings and events"></a>
+  <a class="brand logo" href="#top"><img src="images/logo-cream.jpg" alt="Poplar Farm: field hire for weddings and events"></a>
   <div class="tag">A venue you can truly make your own</div>
   <p class="fcontact">Poplar Farm, Kingston Seymour, Somerset BS21 6UN<br>07812 766942 · poplar.farm.ks@gmail.com</p>
   <div class="flinks"><a href="#venue">The venue</a><a href="#packages">Packages</a><a href="#gallery">Gallery</a><a href="#enquire">Enquire</a><a href="https://www.instagram.com/poplar.farm/" target="_blank" rel="noopener">Instagram</a></div>
@@ -528,6 +557,11 @@ dialog.done p{color:var(--muted); margin:0 0 26px}
     const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }),{threshold:.12, rootMargin:'0px 0px -40px 0px'});
     items.forEach(el=>io.observe(el));
   } else items.forEach(el=>el.classList.add('in'));
+  const showAll=()=>items.forEach(el=>el.classList.add('in'));
+  const check=()=>{ const vh=innerHeight; items.forEach(el=>{ if(!el.classList.contains('in') && el.getBoundingClientRect().top<vh*0.95) el.classList.add('in'); }); };
+  addEventListener('scroll',check,{passive:true});
+  // if the page is shown at full height inside a frame (no scrolling of its own), show everything
+  let tries=0; const t=setInterval(()=>{ tries++; if(document.documentElement.scrollHeight<=innerHeight+20) { showAll(); clearInterval(t); } if(tries>15) clearInterval(t); },700);
 
   const lb=document.getElementById('lb'), li=lb.querySelector('img');
   document.querySelectorAll('.gal button').forEach(b=>b.addEventListener('click',()=>{ const i=b.querySelector('img'); li.src=i.src; li.alt=i.alt; lb.showModal(); }));
